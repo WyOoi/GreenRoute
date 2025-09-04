@@ -5,7 +5,8 @@ import { MapPin, Route, Sliders, Leaf, Shield, Thermometer, Clock } from 'lucide
 import RouteInputForm from '@/components/RouteInputForm';
 import RouteOptionsPanel from '@/components/RouteOptionsPanel';
 import PreferenceSlider from '@/components/PreferenceSlider';
-import OpenStreetMap from '@/components/OpenStreetMap';
+import dynamic from 'next/dynamic';
+const OpenStreetMap = dynamic(() => import('@/components/OpenStreetMap'), { ssr: false });
 
 export default function SearchPage() {
   const [mapCenter, setMapCenter] = useState([37.7749, -122.4194]);
