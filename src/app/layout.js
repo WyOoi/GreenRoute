@@ -15,13 +15,18 @@ export const metadata = {
   title: "GreenRoute - Smart Route Planner",
   description: "A smart route planner for healthier, greener commutes that considers air quality and shade",
   manifest: "/manifest.json",
-  themeColor: "#059669",
-  viewport: "width=device-width, initial-scale=1, maximum-scale=1",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
     title: "GreenRoute"
   }
+};
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 1,
+  themeColor: '#059669'
 };
 
 export default function RootLayout({ children }) {

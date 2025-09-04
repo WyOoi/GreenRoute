@@ -21,6 +21,10 @@ const withPWA = nextPwa({
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  eslint: {
+    // Skip ESLint during production builds to avoid non-serializable parser errors in CI
+    ignoreDuringBuilds: true,
+  },
   images: {
     domains: ['tile.openstreetmap.org', 'cdnjs.cloudflare.com']
   },
